@@ -22,7 +22,7 @@
 
 ## 01 / The work
 
-I'm **Asif Ali**, a Junior Assistant in **HIS IT** and a **B.Tech Computer Science (Artificial Intelligence)** graduate. I work across hospital information systems, analytics, and applied computer vision.
+I'm **Asif Ali**, an **Associate Software Engineer** and a **B.Tech Computer Science (Artificial Intelligence)** graduate. My work spans HIS/EMR support, SQL reporting, application QA, analytics, and applied computer vision.
 
 My approach is practical: understand the workflow, make the data dependable, then build something people can use. I document limits alongside results.
 
@@ -83,7 +83,7 @@ My approach is practical: understand the workflow, make the data dependable, the
 
 ## 03 / Experience & education
 
-<p><b>Junior Assistant, HIS IT</b> &nbsp;·&nbsp; Hamdard Institute of Medical Sciences &amp; Research / HAHC Hospital<br><sub>May 2025 — present</sub></p>
+<p><b>Associate Software Engineer</b> &nbsp;·&nbsp; HIS/EMR Support · SQL Reporting · App QA<br>Hamdard Institute of Medical Sciences &amp; Research / HAHC Hospital<br><sub>May 2025 — present</sub></p>
 
 - Support core HIS and EMR workflows across OPD, IPD, and reporting.
 - Built SQL reporting automation, reducing manual reporting effort by about 40%.
