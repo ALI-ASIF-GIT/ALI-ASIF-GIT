@@ -53,6 +53,24 @@ class AsifAli:
 
 ## Featured Projects
 
+<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/nvr-camera-dashboard/main/assets/nvr-dashboard-banner.svg" alt="Animated NVR Camera Dashboard project banner" width="100%"></a>
+
+### NVR Camera Dashboard
+<sub>In-house camera access workflow · built by Asif Ali</sub>
+
+A FastAPI dashboard that brings camera discovery, location and area permissions, live viewing, and audit trails into one role-based workflow.
+
+- **Scoped access:** Admin, Manager, IT Support, User, and Office/TV roles with server-enforced camera permissions.
+- **Credential handling:** recorder credentials are encrypted at rest and kept on the server.
+- **Reviewable actions:** camera activity is logged; recording playback and download requests use separate approvals.
+- **Public source:** organization branding, live configuration, credentials, and footage are excluded.
+
+<img src="https://img.shields.io/badge/Python-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="Python and FastAPI"> <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"> <img src="https://img.shields.io/badge/go2rtc-Streaming-F4A62A?style=flat-square" alt="go2rtc">
+
+**[View repository →](https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard)**
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 <a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD Wait-Time Analysis & Prediction banner" width="100%"></a>
 
 ### 🏥 Hospital OPD Wait-Time Analysis & Prediction
