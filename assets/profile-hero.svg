@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Asif Ali — Healthcare Data and Computer Vision</title>
+  <desc id="desc">Editorial-style animated profile banner with a moving network motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#17171D"/><stop offset="1" stop-color="#25223A"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4A62A"/><stop offset="1" stop-color="#A678B9"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#F0D9B5" stroke-opacity=".045"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+  <circle cx="1110" cy="42" r="122" fill="#A678B9" fill-opacity=".1" filter="url(#soft)"/>
+  <path d="M0 299H1200" stroke="#F0D9B5" stroke-opacity=".12"/>
+  <path d="M62 50H92" stroke="#F4A62A" stroke-width="3" stroke-linecap="round"/>
+  <text x="106" y="54" fill="#D5C8D8" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="3">PORTFOLIO / NEW DELHI, INDIA</text>
+  <text x="58" y="153" fill="#F0D9B5" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="800" letter-spacing="-4">ASIF ALI<tspan fill="#F4A62A">.</tspan></text>
+  <text x="64" y="204" fill="#A678B9" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2">HEALTHCARE DATA <tspan fill="#F4A62A">×</tspan> COMPUTER VISION</text>
+  <text x="64" y="239" fill="#D5C8D8" font-family="Arial,Helvetica,sans-serif" font-size="16">I turn operational data into clear decisions and build vision systems for real-world use.</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">
+    <text x="64" y="324" fill="#A678B9">ANALYTICS</text><circle cx="153" cy="320" r="2" fill="#F4A62A"/>
+    <text x="170" y="324" fill="#A678B9">AI / ML</text><circle cx="239" cy="320" r="2" fill="#F4A62A"/>
+    <text x="257" y="324" fill="#A678B9">HEALTHCARE IT</text>
+  </g>
+  <g transform="translate(887 50)">
+    <circle cx="135" cy="117" r="100" stroke="#A678B9" stroke-opacity=".27"/>
+    <circle cx="135" cy="117" r="74" stroke="#F0D9B5" stroke-opacity=".14" stroke-dasharray="2 8"/>
+    <circle cx="135" cy="117" r="48" stroke="#F4A62A" stroke-opacity=".45"><animate attributeName="r" values="44;52;44" dur="3.8s" repeatCount="indefinite"/></circle>
+    <path d="M42 117H228M135 24V210M69 51L201 183M201 51L69 183" stroke="#A678B9" stroke-opacity=".2"/>
+    <g fill="#F4A62A">
+      <circle cx="135" cy="17" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="235" cy="117" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="135" cy="217" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="35" cy="117" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/></circle>
+    </g>
+    <circle cx="135" cy="117" r="27" fill="#2D2B55" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M121 111a3 3 0 0 1 3-3h8l4 5h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-22a3 3 0 0 1-3-3z" stroke="#F0D9B5" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="135" cy="121" r="5" stroke="#F4A62A" stroke-width="2"/>
+    <path d="M135 39V67M213 117H185M135 195V167M57 117H85" stroke="#F4A62A" stroke-width="1.5" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;16" dur="1.4s" repeatCount="indefinite"/></path>
+  </g>
+  <rect x="1040" y="286" width="95" height="3" rx="1.5" fill="#F4A62A"><animate attributeName="width" values="38;95;38" dur="4s" repeatCount="indefinite"/></rect>
+</svg>

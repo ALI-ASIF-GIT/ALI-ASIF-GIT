@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Areas of focus</title><desc id="desc">Healthcare analytics, computer vision and healthcare IT.</desc>
+  <rect x="1" y="1" width="1198" height="154" rx="20" fill="#1D1B24" stroke="#A678B9" stroke-opacity=".35"/>
+  <path d="M400 24V132M800 24V132" stroke="#F0D9B5" stroke-opacity=".13"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="54" cy="49" r="6" fill="#F4A62A"><animate attributeName="r" values="5;7;5" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="74" y="54" fill="#F0D9B5" font-size="13" font-weight="700" letter-spacing="2">01 / ANALYTICS</text>
+    <text x="54" y="94" fill="#D5C8D8" font-size="16">SQL · Python · Power BI · operational data</text>
+    <circle cx="454" cy="49" r="6" fill="#A678B9"><animate attributeName="r" values="7;5;7" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="474" y="54" fill="#F0D9B5" font-size="13" font-weight="700" letter-spacing="2">02 / COMPUTER VISION</text>
+    <text x="454" y="94" fill="#D5C8D8" font-size="16">YOLO · OpenCV · detection · evaluation</text>
+    <circle cx="854" cy="49" r="6" fill="#F4A62A"><animate attributeName="r" values="5;7;5" dur="2.6s" repeatCount="indefinite"/></circle>
+    <text x="874" y="54" fill="#F0D9B5" font-size="13" font-weight="700" letter-spacing="2">03 / HEALTHCARE IT</text>
+    <text x="854" y="94" fill="#D5C8D8" font-size="16">HIS · EMR · OPD/IPD workflows · support</text>
+  </g>
+  <path d="M54 126H1146" stroke="#F4A62A" stroke-opacity=".35" stroke-dasharray="4 8"><animate attributeName="stroke-dashoffset" values="0;24" dur="3s" repeatCount="indefinite"/></path>
+</svg>
