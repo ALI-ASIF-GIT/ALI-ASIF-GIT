@@ -116,6 +116,7 @@ A classical computer-vision pipeline for plate localization and text extraction 
 [**View project →**](https://github.com/ALI-ASIF-GIT/License-Plate-Recognition)
 
 <br clear="left">
+
 ## Tech Stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,cpp,c,r,dart,flutter,firebase,pytorch,tensorflow,opencv,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons"></p>
@@ -153,7 +154,7 @@ A classical computer-vision pipeline for plate localization and text extraction 
 
 ## Experience
 
-**Junior Assistant, HIS IT** · Hamdard Institute of Medical Sciences & Research (HIMSR) and HAHC Hospital · *May 2025 to present*
+**Associate Software Engineer · HIS IT** · Hamdard Institute of Medical Sciences & Research (HIMSR) and HAHC Hospital · *May 2025 to present*
 
 - Manage core **HIS and EMR modules** (OPD, IPD, Reports), improving data-handling efficiency by about 25%.
 - Built **automated SQL reporting pipelines**, cutting manual reporting effort by about 40%.
