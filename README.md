@@ -53,7 +53,7 @@ class AsifAli:
 
 ## Projects
 
-<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img align="left" width="44%" src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img align="left" width="50%" src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork"></a>
 
 ### 01 · NVR Camera Dashboard
 
@@ -67,7 +67,7 @@ Built in-house for a hospital camera network. Brings locations, areas, NVRs and 
 
 ---
 
-<a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img align="left" width="44%" src="assets/projects/hospital.svg" alt="Hospital OPD wait-time analysis project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img align="left" width="50%" src="assets/projects/hospital.svg" alt="Hospital OPD wait-time analysis project artwork"></a>
 
 ### 02 · Hospital OPD Wait-Time Analysis
 
@@ -80,7 +80,7 @@ Analysed 5,000 OPD visits, answered nine operational questions, compared regress
 
 ---
 
-<a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img align="left" width="44%" src="assets/projects/driver.svg" alt="Driver drowsiness detection project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img align="left" width="50%" src="assets/projects/driver.svg" alt="Driver drowsiness detection project artwork"></a>
 
 ### 03 · Driver Drowsiness Detection
 
@@ -93,7 +93,7 @@ Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webc
 
 ---
 
-<a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img align="left" width="44%" src="assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 comparison project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img align="left" width="50%" src="assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 comparison project artwork"></a>
 
 ### 04 · YOLOv5 vs YOLOv8
 
@@ -106,7 +106,7 @@ Compared both models using the same custom 12-class dataset and evaluation setup
 
 ---
 
-<a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img align="left" width="44%" src="assets/projects/lpr.svg" alt="License plate recognition project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img align="left" width="50%" src="assets/projects/lpr.svg" alt="License plate recognition project artwork"></a>
 
 ### 05 · License Plate Recognition
 
