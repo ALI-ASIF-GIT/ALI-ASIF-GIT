@@ -106,7 +106,7 @@ Compared both models using the same custom 12-class dataset and evaluation setup
 
 ---
 
-<a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img align="left" width="50%" src="assets/projects/lpr.svg" alt="License plate recognition project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img align="left" width="50%" src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/0a6abd49b0a4126c2e40dbb2d64ac1feb1de0dc1/assets/projects/lpr.svg" alt="License plate recognition project artwork"></a>
 
 ### 05 · License Plate Recognition
 
