@@ -1,16 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" role="img" aria-labelledby="title desc">
-<title id="title">Selected project outcomes</title>
-<desc id="desc">About 40 percent less manual reporting, analysis of 5,000 OPD visits, and 98 percent validation mAP at 0.5 for a YOLOv8 model.</desc>
-<rect width="1200" height="154" rx="20" fill="#F4F0E7" stroke="#D9D1C4"/>
-<g font-family="Arial, Helvetica, sans-serif">
- <text x="36" y="37" fill="#6F5AA4" font-family="monospace" font-size="12" letter-spacing="2">SELECTED OUTCOMES</text>
- <path d="M400 24v106M800 24v106" stroke="#D9D1C4"/>
- <text x="38" y="100" fill="#262238" font-size="42" font-weight="700">~40%</text>
- <text x="184" y="96" fill="#625D6E" font-size="15">less manual reporting effort</text>
- <text x="438" y="100" fill="#262238" font-size="42" font-weight="700">5,000</text>
- <text x="590" y="96" fill="#625D6E" font-size="15">OPD visits analysed</text>
- <text x="838" y="100" fill="#262238" font-size="42" font-weight="700">98.0%</text>
- <text x="1000" y="96" fill="#625D6E" font-size="15">YOLOv8 validation mAP@0.5</text>
-</g>
-<circle cx="1160" cy="34" r="6" fill="#F4A62A"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="title desc">
+<title id="title">Mission results</title><desc id="desc">About 40 percent less manual reporting effort, 5,000 outpatient visits analysed, and 98 percent validation mAP at 0.5 for a YOLOv8 model.</desc>
+<rect width="1200" height="168" rx="18" fill="#171721" stroke="#51435F" stroke-width="2"/>
+<path d="M20 15h260l-12 8H20ZM920 145h260l-12 8H920Z" fill="#E94A55"/>
+<text x="32" y="39" fill="#F4A62A" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">MISSION RESULTS / VERIFIED PROJECT METRICS</text>
+<path d="M400 53v90M800 53v90" stroke="#51435F"/>
+<g font-family="Arial, sans-serif"><text x="38" y="109" fill="#F4E5C2" font-size="44" font-weight="900">~40%</text><text x="185" y="105" fill="#C9C3D1" font-size="16">less manual reporting effort</text><text x="435" y="109" fill="#F4E5C2" font-size="44" font-weight="900">5,000</text><text x="585" y="105" fill="#C9C3D1" font-size="16">OPD visits analysed</text><text x="835" y="109" fill="#F4E5C2" font-size="44" font-weight="900">98.0%</text><text x="1003" y="104" fill="#C9C3D1" font-size="15">YOLOv8 validation</text><text x="1004" y="125" fill="#A678B9" font-family="monospace" font-size="12">mAP@0.5</text></g>
+<circle cx="1160" cy="38" r="7" fill="#8BCB79"/>
 </svg>

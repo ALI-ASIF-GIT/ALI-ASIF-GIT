@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title desc">
-<title id="title">Let's build something useful</title>
-<desc id="desc">Connect with Asif Ali for healthcare data analytics, computer vision and applied AI opportunities.</desc>
-<rect width="1200" height="112" rx="18" fill="#211D30"/>
-<path d="M0 0h210" stroke="#F4A62A" stroke-width="4"/>
-<text x="32" y="47" fill="#F4E5C2" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Have a useful problem to solve?</text>
-<text x="34" y="77" fill="#C8C4D6" font-family="monospace" font-size="13" letter-spacing="1">DATA ANALYTICS  ·  COMPUTER VISION  ·  HEALTHCARE IT</text>
-<path d="M1090 56h52m-18-18 18 18-18 18" fill="none" stroke="#F4A62A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="title desc">
+<title id="title">Next quest: build something useful</title><desc id="desc">Connect with Asif Ali to collaborate on healthcare analytics, computer vision and applied AI.</desc>
+<rect width="1200" height="130" rx="18" fill="#282433" stroke="#51435F" stroke-width="2"/>
+<path d="M0 18Q0 0 18 0h390" fill="none" stroke="#F4A62A" stroke-width="5"/>
+<text x="34" y="53" fill="#FFF6E6" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900">NEXT QUEST: BUILD SOMETHING USEFUL.</text>
+<text x="36" y="88" fill="#D3CCDA" font-family="monospace" font-size="13" letter-spacing="2">HEALTHCARE ANALYTICS · COMPUTER VISION · APPLIED AI</text>
+<g transform="translate(1082 65)"><circle r="32" fill="#171721" stroke="#E94A55" stroke-width="3"/><path d="M-13 0h26m-9-10 10 10-10 10" fill="none" stroke="#F4A62A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="1152" cy="24" r="5" fill="#8BCB79"/>
 </svg>

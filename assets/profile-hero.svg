@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Asif Ali — Healthcare Data and Applied AI</title>
-<desc id="desc">Associate Software Engineer working across hospital information systems, data analytics and computer vision.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Asif Ali — Data with a purpose</title><desc id="desc">Anime-inspired original manga poster for an Associate Software Engineer working in healthcare systems, analytics and computer vision.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111A"/><stop offset="1" stop-color="#242039"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A678B9"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11121A"/><stop offset=".58" stop-color="#211C2B"/><stop offset="1" stop-color="#38202B"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#FFE5A5"/><stop offset="1" stop-color="#F4A62A"/></radialGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#F4E5C2" opacity=".18"/></pattern>
+ <linearGradient id="slash"><stop stop-color="#F4A62A" stop-opacity="0"/><stop offset=".48" stop-color="#FFE4A0"/><stop offset=".62" stop-color="#E94A55"/><stop offset="1" stop-color="#E94A55" stop-opacity="0"/></linearGradient>
 </defs>
-<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-<rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-<path d="M0 18Q0 0 18 0h370" fill="none" stroke="#F4A62A" stroke-width="4"/>
-<text x="64" y="62" fill="#D5B9E2" font-family="monospace" font-size="14" letter-spacing="3">ASIF ALI  /  NEW DELHI, INDIA</text>
-<text x="60" y="158" fill="#F4E5C2" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Data into decisions.</text>
-<text x="64" y="205" fill="#C8C4D6" font-family="Arial, Helvetica, sans-serif" font-size="22">Healthcare systems · analytics · computer vision</text>
-<rect x="64" y="247" width="245" height="38" rx="19" fill="#302A43" stroke="#A678B9"/>
-<circle cx="84" cy="266" r="5" fill="#F4A62A"/>
-<text x="100" y="271" fill="#F4E5C2" font-family="monospace" font-size="13" letter-spacing="1">ASSOCIATE SOFTWARE ENGINEER</text>
-<g transform="translate(760 55)">
- <path d="M0 52h56m0 0v85m0 0h58" fill="none" stroke="url(#glow)" stroke-width="2" stroke-dasharray="5 7"/>
- <rect x="0" y="0" width="278" height="74" rx="14" fill="#1C1A28" stroke="#51435F"/>
- <circle cx="28" cy="37" r="10" fill="#302A43" stroke="#F4A62A"/>
- <path d="M23 37h10M28 32v10" stroke="#F4A62A" stroke-width="2"/>
- <text x="52" y="33" fill="#D5B9E2" font-family="monospace" font-size="11" letter-spacing="2">01 / OPERATIONS</text>
- <text x="52" y="53" fill="#F4E5C2" font-family="Arial, sans-serif" font-size="16">HIS · EMR · reporting</text>
- <rect x="56" y="95" width="278" height="74" rx="14" fill="#1C1A28" stroke="#51435F"/>
- <circle cx="84" cy="132" r="10" fill="#302A43" stroke="#A678B9"/>
- <path d="M79 135l4-6 4 4 4-7" fill="none" stroke="#D5B9E2" stroke-width="2"/>
- <text x="108" y="128" fill="#D5B9E2" font-family="monospace" font-size="11" letter-spacing="2">02 / ANALYTICS</text>
- <text x="108" y="148" fill="#F4E5C2" font-family="Arial, sans-serif" font-size="16">SQL · Python · Power BI</text>
- <rect x="114" y="190" width="278" height="74" rx="14" fill="#1C1A28" stroke="#51435F"/>
- <circle cx="142" cy="227" r="10" fill="#302A43" stroke="#F4A62A"/>
- <rect x="137" y="222" width="10" height="10" rx="2" fill="none" stroke="#F4A62A" stroke-width="2"/>
- <text x="166" y="223" fill="#D5B9E2" font-family="monospace" font-size="11" letter-spacing="2">03 / VISION</text>
- <text x="166" y="243" fill="#F4E5C2" font-family="Arial, sans-serif" font-size="16">YOLO · OpenCV · ML</text>
+<rect width="1200" height="390" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="22" fill="url(#dots)"/>
+<path d="M0 15Q0 0 15 0h430" fill="none" stroke="#E94A55" stroke-width="5"/>
+<path d="M0 329L1200 198v65L0 390Z" fill="#E94A55" opacity=".08"/>
+<text x="56" y="58" fill="#F4A62A" font-family="monospace" font-size="14" font-weight="700" letter-spacing="3">FIELD DOSSIER 001  /  NEW DELHI, INDIA</text>
+<text x="52" y="157" fill="#FFF6E6" font-family="Arial Black, Arial, sans-serif" font-size="79" font-weight="900" letter-spacing="-3">ASIF ALI</text>
+<path d="M57 176h425" stroke="#E94A55" stroke-width="6"/>
+<text x="58" y="220" fill="#F4E5C2" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">DATA WITH A PURPOSE.</text>
+<text x="58" y="261" fill="#D3CCDA" font-family="Arial, sans-serif" font-size="19">Healthcare systems · analytics · computer vision</text>
+<rect x="58" y="300" width="315" height="42" rx="21" fill="#282433" stroke="#8271A0"/>
+<circle cx="80" cy="321" r="6" fill="#8BCB79"/>
+<text x="98" y="326" fill="#FFF6E6" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">ASSOCIATE SOFTWARE ENGINEER</text>
+<!-- Original manga-inspired compass / camera illustration -->
+<g transform="translate(830 191)">
+ <circle r="139" fill="#171721" stroke="#8271A0" stroke-width="2"/>
+ <circle r="121" fill="none" stroke="#F4A62A" stroke-width="2" stroke-dasharray="3 8"/>
+ <circle r="95" fill="#282433" stroke="#E94A55" stroke-width="3"/>
+ <circle r="68" fill="#171721" stroke="#F4A62A" stroke-width="2"/>
+ <circle r="46" fill="url(#sun)"/>
+ <circle r="25" fill="#171721" stroke="#FFF6E6" stroke-width="3"/>
+ <circle r="10" fill="#E94A55"/>
+ <path d="M-152-82L108-123l30 17L-132-58Z" fill="url(#slash)" transform="rotate(-23)"/>
+ <path d="M0-178v25M0 153v25M-178 0h25M153 0h25" stroke="#F4E5C2" stroke-width="3"/>
+ <path d="M-105-105l18 18M105 105l-18-18M105-105l-18 18M-105 105l18-18" stroke="#8BCB79" stroke-width="3"/>
+ <text x="0" y="-161" fill="#F4E5C2" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="2">OBSERVE</text>
+ <text x="0" y="174" fill="#F4E5C2" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="2">BUILD</text>
 </g>
-<text x="1118" y="316" text-anchor="end" fill="#A678B9" font-family="monospace" font-size="11" letter-spacing="2">BUILD WITH CONTEXT. MEASURE THE RESULT.</text>
+<g transform="translate(1010 65)"><rect width="136" height="36" rx="18" fill="#282433" stroke="#8BCB79"/><circle cx="19" cy="18" r="5" fill="#8BCB79"/><text x="34" y="22" fill="#E7E1D5" font-family="monospace" font-size="11" letter-spacing="1">QUEST ACTIVE</text></g>
+<text x="1140" y="365" text-anchor="end" fill="#C9B8D6" font-family="monospace" font-size="11" letter-spacing="2">OPS → INSIGHT → IMPACT</text>
 </svg>
