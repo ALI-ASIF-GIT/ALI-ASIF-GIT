@@ -93,6 +93,14 @@ Google Data Analytics · Google AI Essentials · NVIDIA Getting Started with Dee
 
 Model evaluation · MLOps fundamentals · dependable application workflows
 
+## Around my work
+
+- 🔭 **Currently working on:** The NVR Camera Dashboard and practical reporting workflows for hospital IT.
+- 🤝 **Looking to collaborate on:** Healthcare analytics, computer vision, and useful tools for real operational problems.
+- 🙌 **Looking for help with:** Recorder API integrations and reliable archive-playback workflows.
+- 🌱 **Currently learning:** Model evaluation, MLOps fundamentals, and production-ready application workflows.
+- 💬 **Ask me about:** HIS / EMR workflows, SQL reporting, Power BI, YOLO, and OpenCV.
+- ⚡ **Fun fact:** My best project ideas usually start with a recurring hospital workflow I can simplify.
 <p align="center">
   <a href="https://linkedin.com/in/asif-ali-083202208"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20TALK-302A43?style=for-the-badge&logo=linkedin&logoColor=F4E5C2" alt="Connect on LinkedIn"></a>
   <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-F4A62A?style=for-the-badge&logo=gmail&logoColor=17171D" alt="Email Asif"></a>
