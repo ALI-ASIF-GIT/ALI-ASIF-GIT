@@ -1,6 +1,6 @@
-<img src="assets/header.svg" alt="Asif Ali: Data Analyst, Computer Vision and AI/ML, Healthcare IT" width="100%">
+<img src="assets/header.svg" alt="Asif Ali: Associate Software Engineer in HIS IT, healthcare analytics and computer vision" width="100%">
 
-<img src="assets/roles.svg" alt="Data Analyst, Computer Vision, AI/ML, Healthcare IT" width="100%">
+<img src="assets/roles.svg" alt="Associate Software Engineer in HIS IT" width="100%">
 
 <p align="center">
   Turning <b>hospital data</b> into decisions and models.<br>
@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/asif-ali-083202208"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://ali-asif-git.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://aliasif-dev.web.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Open%20to-Work-22C55E?style=for-the-badge" alt="Open to work">
 </p>
 
@@ -22,7 +22,7 @@
 
 ```python
 class AsifAli:
-    role      = "Junior Assistant, HIS IT @ HIMSR / HAHC Hospital"
+    role      = "Associate Software Engineer, HIS IT @ HIMSR / HAHC Hospital"
     education = "B.Tech CSE (AI), Jamia Hamdard, CGPA 8.74"
     location  = "New Delhi, India"
     works_on  = ["SQL reporting", "OPD / IPD data", "EMR modules"]
@@ -52,6 +52,12 @@ class AsifAli:
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## Featured Projects
+### NVR Camera Dashboard
+<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project banner" width="100%"></a>
+
+Built in-house for the hospital camera network. Organizes locations, areas, NVRs and cameras in one dashboard, with role-scoped viewing, audit logs and recording approval workflows. Archive playback and clip export depend on recorder integration.
+
+[**View repository →**](https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard)
 
 ### 🏥 Hospital OPD Wait-Time Analysis & Prediction
 <a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD Wait-Time Analysis banner" width="100%"></a>
