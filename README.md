@@ -53,7 +53,7 @@ class AsifAli:
 
 ## Projects
 
-<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img align="left" width="50%" src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork"></a>
+<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img align="left" width="50%" src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2979e0f49b22e3740b28480c346ae53a77acf87c/assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork"></a>
 
 ### 01 · NVR Camera Dashboard
 
