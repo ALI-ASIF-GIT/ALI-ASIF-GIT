@@ -1,89 +1,157 @@
+<img src="assets/header.svg" alt="Asif Ali: Data Analyst, Computer Vision and AI/ML, Healthcare IT" width="100%">
+
+<img src="assets/roles.svg" alt="Data Analyst, Computer Vision, AI/ML, Healthcare IT" width="100%">
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-hero.svg" alt="Asif Ali — the signal in the noise: healthcare systems, analytics and computer vision" width="100%">
+  Turning <b>hospital data</b> into decisions and models.<br>
+  I analyse operational data with <b>SQL, Python and Power BI</b>, and build <b>computer-vision systems</b> with YOLO and OpenCV.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/asif-ali-083202208"><img src="https://img.shields.io/badge/LINKEDIN-MEET%20THE%20CREW-3E3656?style=for-the-badge&logo=linkedin&logoColor=F7F0E3" alt="Connect on LinkedIn"></a>
-  <a href="https://aliasif-dev.web.app"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN%20THE%20MAP-557B5E?style=for-the-badge&logo=firebase&logoColor=white" alt="Visit portfolio"></a>
-  <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20A%20SIGNAL-C83D39?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Asif"></a>
+  <a href="https://linkedin.com/in/asif-ali-083202208"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ali-asif-git.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <img src="https://img.shields.io/badge/Open%20to-Work-22C55E?style=for-the-badge" alt="Open to work">
 </p>
 
-<p align="center"><b>Associate Software Engineer · HIS IT · Healthcare Analytics · Computer Vision</b></p>
+<img src="assets/kpi.svg" alt="Impact: 40% less manual reporting, 25% better data handling, 5,000 OPD visits analysed, 98.0% mAP@0.5" width="100%">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-impact.svg" alt="Selected outcomes: around 40 percent less manual reporting effort, 5,000 OPD visits analysed, 98 percent YOLOv8 validation mAP at 0.5" width="100%">
-</p>
+<img src="assets/divider.svg" alt="" width="100%">
 
-## The origin story
+## 👋 About me
 
-I'm **Asif Ali**, an **Associate Software Engineer** in HIS IT at **HIMSR / HAHC Hospital**, New Delhi. I support hospital information systems and EMR workflows, automate reporting, and build analytics and computer-vision projects around real problems.
+```python
+class AsifAli:
+    role      = "Junior Assistant, HIS IT @ HIMSR / HAHC Hospital"
+    education = "B.Tech CSE (AI), Jamia Hamdard, CGPA 8.74"
+    location  = "New Delhi, India"
+    works_on  = ["SQL reporting", "OPD / IPD data", "EMR modules"]
+    builds    = ["Power BI dashboards", "YOLO detectors", "ML models"]
+    looking_for = "Data Analyst / Computer Vision / AI-ML roles"
 
-I start by understanding the workflow, check the data before trusting it, then explain what the result can—and cannot—tell us.
+    def mindset(self):
+        return "Clean data first, then clever models. Report limits honestly."
+```
 
-## Project field notes
+| 🔭 Building | 🌱 Learning | 💼 Looking for |
+|---|---|---|
+| Healthcare analytics and CV portfolio projects | Deeper ML, MLOps basics, model evaluation | Entry-level Data Analyst, CV and AI/ML roles |
+
+<img src="assets/timeline.svg" alt="Journey: B.Tech 2020, graduated 2024, certifications, HIS IT 2025, portfolio projects" width="100%">
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## What I do
+
+| 📊 Data Analytics | 👁️ Computer Vision & ML | 🏥 Healthcare IT |
+|---|---|---|
+| SQL reporting, data cleaning, EDA | Object detection with YOLOv5 / YOLOv8 | Hospital Information System (HIS) and EMR modules |
+| Power BI dashboards for stakeholders | Real-time inference with OpenCV | OPD / IPD data workflows, LAN and HIS support |
+| Predictive models with scikit-learn | Transfer learning, model comparison | Reporting automation, process stabilisation |
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Featured Projects
+
+### 🏥 Hospital OPD Wait-Time Analysis & Prediction
+<a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD Wait-Time Analysis banner" width="100%"></a>
+
+Built alongside my HIS IT role, on a public Kaggle dataset: end-to-end analytics on **5,000 OPD visits**: SQL and pandas cleaning, 9 business questions, three regression models tuned with GridSearchCV (Random Forest best, MAE ≈ 27 min) and a 3-page Power BI dashboard. Findings and limits are documented honestly in the repo.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+[**View repository →**](https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis)
+
+### More projects
 
 <table>
-  <tbody>
-    <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard manga-style mission illustration" width="100%"></a></td>
-      <td width="62%" valign="top"><h3>01 · NVR Camera Dashboard</h3><p>Built in-house for a hospital camera network. Organizes locations, areas, recorders and cameras in one role-aware dashboard, with scoped viewing, audit logs and approval workflows.</p><p><sub>FastAPI · SQLite · JavaScript · go2rtc</sub></p><p><sub>Archive playback and clip export still depend on recorder integration.</sub></p><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><b>Explore project →</b></a></td>
-    </tr>
-    <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/hospital.svg" alt="OPD wait-time analytics manga-style mission illustration" width="100%"></a></td>
-      <td width="62%" valign="top"><h3>02 · OPD Wait-Time Analysis</h3><p>Analysed 5,000 visits from a public dataset, compared regression models and built a three-page Power BI dashboard.</p><p><sub>SQL · pandas · scikit-learn · Power BI · MAE ≈ 27 min</sub></p><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><b>Read the case study →</b></a></td>
-    </tr>
-    <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/driver.svg" alt="Driver attention detection manga-style mission illustration" width="100%"></a></td>
-      <td width="62%" valign="top"><h3>03 · Driver Drowsiness Detection</h3><p>Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webcam input.</p><p><sub>98.0% validation mAP@0.5 · YOLOv8 · OpenCV</sub></p><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><b>View project →</b></a></td>
-    </tr>
-    <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 manga-style comparison illustration" width="100%"></a></td>
-      <td width="62%" valign="top"><h3>04 · YOLOv5 vs YOLOv8</h3><p>A like-for-like comparison on the same custom 12-class dataset and evaluation setup.</p><p><sub>Validation mAP@0.5 · 0.718 vs 0.721</sub></p><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View comparison →</b></a></td>
-    </tr>
-    <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/lpr.svg" alt="License plate recognition manga-style mission illustration" width="100%"></a></td>
-      <td width="62%" valign="top"><h3>05 · License Plate Recognition</h3><p>A classical computer-vision pipeline using contour-based plate localization and EasyOCR.</p><p><sub>OpenCV · Canny edges · EasyOCR</sub></p><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><b>View project →</b></a></td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ALI-ASIF-GIT/driver-drowsiness-detection"><img src="assets/projects/driver.svg" alt="Driver Drowsiness Detection banner" width="100%"></a>
+      <h4>🚗 Driver Drowsiness Detection</h4>
+      <i>B.Tech final-year project.</i> Real-time drowsiness and yawning detection with a fine-tuned YOLOv8 on images, video and webcam. <b>98.0% mAP@0.5</b> on the validation set.<br><br>
+      <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black" alt="YOLOv8">
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"><br><br>
+      <a href="https://github.com/ALI-ASIF-GIT/driver-drowsiness-detection"><b>View repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="assets/projects/yolo.svg" alt="YOLOv5 vs YOLOv8 banner" width="100%"></a>
+      <h4>⚔️ YOLOv5 vs YOLOv8</h4>
+      <i>B.Tech project.</i> Same custom 12-class dataset, same recipe, side-by-side metrics and detections. Near-identical mAP, with YOLOv8 more confident on most shared objects.<br><br>
+      <img src="https://img.shields.io/badge/YOLOv5-F59E0B?style=flat-square" alt="YOLOv5">
+      <img src="https://img.shields.io/badge/YOLOv8-22D3EE?style=flat-square&logoColor=black" alt="YOLOv8">
+      <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab"><br><br>
+      <a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View repository →</b></a>
+    </td>
+  </tr>
 </table>
 
-## The toolkit
+Also: [**License Plate Recognition**](https://github.com/ALI-ASIF-GIT/License-Plate-Recognition), a B.Tech project: an OCR + OpenCV pipeline (ROI extraction, noise reduction, contour detection).
 
-| Discipline | Tools |
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Tech Stack
+
+<p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,cpp,c,r,dart,flutter,firebase,pytorch,tensorflow,opencv,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons"></p>
+
+**Languages** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+**Data & BI** &nbsp;
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**AI / ML** &nbsp;
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv5%20%7C%20YOLOv8-111F68?style=flat-square)
+
+**Tools** &nbsp;
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Experience
+
+**Junior Assistant, HIS IT** · Hamdard Institute of Medical Sciences & Research (HIMSR) and HAHC Hospital · *May 2025 to present*
+
+- Manage core **HIS and EMR modules** (OPD, IPD, Reports), improving data-handling efficiency by about 25%.
+- Built **automated SQL reporting pipelines**, cutting manual reporting effort by about 40%.
+- Proposed AI-based triage automation concepts for real hospital workflows.
+- Resolved LAN and HIS access issues to keep systems up for clinical staff; stabilised POS payment operations.
+
+## Education & Certifications
+
+| | |
 |---|---|
-| **Data & reporting** | Python · SQL · pandas · NumPy · Power BI · Jupyter |
-| **Machine learning** | scikit-learn · PyTorch · TensorFlow / Keras · model evaluation |
-| **Computer vision** | YOLOv5 / YOLOv8 · OpenCV · EasyOCR |
-| **Applications & systems** | FastAPI · JavaScript · SQLite · Firebase · go2rtc · Git |
+| 🎓 **B.Tech, CSE (Artificial Intelligence)** | Jamia Hamdard, New Delhi · 2020 to 2024 · CGPA 8.74 / 10 |
+| 📜 Google Data Analytics | Coursera · Oct 2024 |
+| 📜 Google AI Essentials | Coursera · Oct 2024 |
+| 📜 Getting Started with Deep Learning | NVIDIA · Nov 2024 |
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,pytorch,tensorflow,opencv,git,github,vscode&theme=light&perline=8" alt="Python, SQL, PyTorch, TensorFlow, OpenCV, Git, GitHub and VS Code"></p>
+<img src="assets/divider.svg" alt="" width="100%">
 
-## The training arc
+## Let's connect
 
-**Associate Software Engineer · HIS IT**<br>
-Hamdard Institute of Medical Sciences & Research / HAHC Hospital · *May 2025 – present*
+I'm looking for **Data Analyst, Computer Vision and AI/ML roles** where healthcare-grade data discipline meets applied machine learning. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/asif-ali-083202208) or [email](mailto:asifaliali0989191@gmail.com).
 
-- Support HIS and EMR workflows across OPD, IPD and reporting.
-- Built SQL reporting automation that reduced manual reporting effort by about 40%.
-- Improved data handling by about 25% through workflow and reporting changes.
-- Support LAN, HIS access and POS payment operations for clinical teams.
-
-**B.Tech, Computer Science (Artificial Intelligence)** · Jamia Hamdard · *2020–2024* · **CGPA 8.74 / 10**
-
-Google Data Analytics · Google AI Essentials · NVIDIA Getting Started with Deep Learning
-
-## Current chapter
-
-- 🔭 **Working on:** The NVR Camera Dashboard and practical hospital reporting workflows.
-- 🤝 **Looking to collaborate on:** Healthcare analytics, computer vision and useful AI/ML projects.
-- 🙌 **Looking for help with:** Recorder API integrations and reliable archive-playback workflows.
-- 🌱 **Currently learning:** Model evaluation, MLOps fundamentals, and production-ready APIs.
-- 💬 **Ask me about:** HIS / EMR, SQL reporting, Power BI, YOLO and OpenCV.
-- ⚡ **Fun fact:** A maze of 10+ separate NVRs inspired my in-house camera dashboard.
-
-<p align="center">
-  <a href="https://linkedin.com/in/asif-ali-083202208"><img src="https://img.shields.io/badge/LINKEDIN-SAY%20HELLO-3E3656?style=for-the-badge&logo=linkedin&logoColor=F7F0E3" alt="LinkedIn"></a>
-  <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/EMAIL-START%20A%20CONVERSATION-C83D39?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-footer.svg" alt="Connect with Asif Ali about healthcare analytics, computer vision and applied AI" width="100%"></p>
+<img src="assets/footer.svg" alt="Open to Data Analyst, Computer Vision and AI/ML roles" width="100%">
