@@ -53,30 +53,69 @@ class AsifAli:
 
 ## Projects
 
-<table>
-  <tbody>
-    <tr>
-      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork" width="100%"></a></td>
-      <td width="54%" valign="middle"><h3>01 · NVR Camera Dashboard</h3><p>Built in-house for a hospital camera network. Brings locations, areas, NVRs and cameras into one role-aware dashboard with scoped viewing, audit logs and recording approval workflows.</p><p><sub>FastAPI · SQLite · JavaScript · go2rtc</sub></p><p><sub>Archive playback and clip export depend on recorder integration.</sub></p><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><b>Explore project →</b></a></td>
-    </tr>
-    <tr>
-      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD wait-time analysis project artwork" width="100%"></a></td>
-      <td width="54%" valign="middle"><h3>02 · Hospital OPD Wait-Time Analysis</h3><p>Analysed 5,000 OPD visits, answered nine operational questions, compared regression models and built a three-page Power BI dashboard.</p><p><sub>SQL · pandas · scikit-learn · Power BI · best MAE ≈ 27 min</sub></p><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><b>Read the case study →</b></a></td>
-    </tr>
-    <tr>
-      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img src="assets/projects/driver.svg" alt="Driver drowsiness detection project artwork" width="100%"></a></td>
-      <td width="54%" valign="middle"><h3>03 · Driver Drowsiness Detection</h3><p>Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webcam input.</p><p><sub>YOLOv8 · OpenCV · 98.0% validation mAP@0.5</sub></p><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><b>View project →</b></a></td>
-    </tr>
-    <tr>
-      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 comparison project artwork" width="100%"></a></td>
-      <td width="54%" valign="middle"><h3>04 · YOLOv5 vs YOLOv8</h3><p>Compared both models using the same custom 12-class dataset and evaluation setup.</p><p><sub>Validation mAP@0.5 · YOLOv5 0.718 · YOLOv8 0.721</sub></p><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View comparison →</b></a></td>
-    </tr>
-    <tr>
-      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img src="assets/projects/lpr.svg" alt="License plate recognition project artwork" width="100%"></a></td>
-      <td width="54%" valign="middle"><h3>05 · License Plate Recognition</h3><p>A classical computer-vision pipeline for plate localization and text extraction using OpenCV and EasyOCR.</p><p><sub>OpenCV · contour detection · EasyOCR</sub></p><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><b>View project →</b></a></td>
-    </tr>
-  </tbody>
-</table>
+<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img align="left" width="44%" src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork"></a>
+
+### 01 · NVR Camera Dashboard
+
+Built in-house for a hospital camera network. Brings locations, areas, NVRs and cameras into one role-aware dashboard with scoped viewing, audit logs and recording approval workflows.
+
+**FastAPI · SQLite · JavaScript · go2rtc**<br>
+[**Explore project →**](https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard)<br>
+<sub>Archive playback and clip export depend on recorder integration.</sub>
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img align="left" width="44%" src="assets/projects/hospital.svg" alt="Hospital OPD wait-time analysis project artwork"></a>
+
+### 02 · Hospital OPD Wait-Time Analysis
+
+Analysed 5,000 OPD visits, answered nine operational questions, compared regression models and built a three-page Power BI dashboard.
+
+**SQL · pandas · scikit-learn · Power BI · best MAE ≈ 27 min**<br>
+[**Read the case study →**](https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis)
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img align="left" width="44%" src="assets/projects/driver.svg" alt="Driver drowsiness detection project artwork"></a>
+
+### 03 · Driver Drowsiness Detection
+
+Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webcam input.
+
+**YOLOv8 · OpenCV · 98.0% validation mAP@0.5**<br>
+[**View project →**](https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION)
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img align="left" width="44%" src="assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 comparison project artwork"></a>
+
+### 04 · YOLOv5 vs YOLOv8
+
+Compared both models using the same custom 12-class dataset and evaluation setup.
+
+**Validation mAP@0.5 · YOLOv5 0.718 · YOLOv8 0.721**<br>
+[**View comparison →**](https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8)
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img align="left" width="44%" src="assets/projects/lpr.svg" alt="License plate recognition project artwork"></a>
+
+### 05 · License Plate Recognition
+
+A classical computer-vision pipeline for plate localization and text extraction using OpenCV and EasyOCR.
+
+**OpenCV · contour detection · EasyOCR**<br>
+[**View project →**](https://github.com/ALI-ASIF-GIT/License-Plate-Recognition)
+
+<br clear="left">
 ## Tech Stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,cpp,c,r,dart,flutter,firebase,pytorch,tensorflow,opencv,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons"></p>
