@@ -51,56 +51,32 @@ class AsifAli:
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## Featured Projects
-### NVR Camera Dashboard
-<a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project banner" width="100%"></a>
-
-Built in-house for the hospital camera network. Organizes locations, areas, NVRs and cameras in one dashboard, with role-scoped viewing, audit logs and recording approval workflows. Archive playback and clip export depend on recorder integration.
-
-[**View repository →**](https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard)
-
-### 🏥 Hospital OPD Wait-Time Analysis & Prediction
-<a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD Wait-Time Analysis banner" width="100%"></a>
-
-Built alongside my HIS IT role, on a public Kaggle dataset: end-to-end analytics on **5,000 OPD visits**: SQL and pandas cleaning, 9 business questions, three regression models tuned with GridSearchCV (Random Forest best, MAE ≈ 27 min) and a 3-page Power BI dashboard. Findings and limits are documented honestly in the repo.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-[**View repository →**](https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis)
-
-### More projects
+## Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ALI-ASIF-GIT/driver-drowsiness-detection"><img src="assets/projects/driver.svg" alt="Driver Drowsiness Detection banner" width="100%"></a>
-      <h4>🚗 Driver Drowsiness Detection</h4>
-      <i>B.Tech final-year project.</i> Real-time drowsiness and yawning detection with a fine-tuned YOLOv8 on images, video and webcam. <b>98.0% mAP@0.5</b> on the validation set.<br><br>
-      <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black" alt="YOLOv8">
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"><br><br>
-      <a href="https://github.com/ALI-ASIF-GIT/driver-drowsiness-detection"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="assets/projects/yolo.svg" alt="YOLOv5 vs YOLOv8 banner" width="100%"></a>
-      <h4>⚔️ YOLOv5 vs YOLOv8</h4>
-      <i>B.Tech project.</i> Same custom 12-class dataset, same recipe, side-by-side metrics and detections. Near-identical mAP, with YOLOv8 more confident on most shared objects.<br><br>
-      <img src="https://img.shields.io/badge/YOLOv5-F59E0B?style=flat-square" alt="YOLOv5">
-      <img src="https://img.shields.io/badge/YOLOv8-22D3EE?style=flat-square&logoColor=black" alt="YOLOv8">
-      <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab"><br><br>
-      <a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View repository →</b></a>
-    </td>
-  </tr>
+  <tbody>
+    <tr>
+      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard project artwork" width="100%"></a></td>
+      <td width="54%" valign="middle"><h3>01 · NVR Camera Dashboard</h3><p>Built in-house for a hospital camera network. Brings locations, areas, NVRs and cameras into one role-aware dashboard with scoped viewing, audit logs and recording approval workflows.</p><p><sub>FastAPI · SQLite · JavaScript · go2rtc</sub></p><p><sub>Archive playback and clip export depend on recorder integration.</sub></p><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><b>Explore project →</b></a></td>
+    </tr>
+    <tr>
+      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg" alt="Hospital OPD wait-time analysis project artwork" width="100%"></a></td>
+      <td width="54%" valign="middle"><h3>02 · Hospital OPD Wait-Time Analysis</h3><p>Analysed 5,000 OPD visits, answered nine operational questions, compared regression models and built a three-page Power BI dashboard.</p><p><sub>SQL · pandas · scikit-learn · Power BI · best MAE ≈ 27 min</sub></p><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><b>Read the case study →</b></a></td>
+    </tr>
+    <tr>
+      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img src="assets/projects/driver.svg" alt="Driver drowsiness detection project artwork" width="100%"></a></td>
+      <td width="54%" valign="middle"><h3>03 · Driver Drowsiness Detection</h3><p>Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webcam input.</p><p><sub>YOLOv8 · OpenCV · 98.0% validation mAP@0.5</sub></p><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><b>View project →</b></a></td>
+    </tr>
+    <tr>
+      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 comparison project artwork" width="100%"></a></td>
+      <td width="54%" valign="middle"><h3>04 · YOLOv5 vs YOLOv8</h3><p>Compared both models using the same custom 12-class dataset and evaluation setup.</p><p><sub>Validation mAP@0.5 · YOLOv5 0.718 · YOLOv8 0.721</sub></p><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View comparison →</b></a></td>
+    </tr>
+    <tr>
+      <td width="46%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img src="assets/projects/lpr.svg" alt="License plate recognition project artwork" width="100%"></a></td>
+      <td width="54%" valign="middle"><h3>05 · License Plate Recognition</h3><p>A classical computer-vision pipeline for plate localization and text extraction using OpenCV and EasyOCR.</p><p><sub>OpenCV · contour detection · EasyOCR</sub></p><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><b>View project →</b></a></td>
+    </tr>
+  </tbody>
 </table>
-
-Also: [**License Plate Recognition**](https://github.com/ALI-ASIF-GIT/License-Plate-Recognition), a B.Tech project: an OCR + OpenCV pipeline (ROI extraction, noise reduction, contour detection).
-
-<img src="assets/divider.svg" alt="" width="100%">
-
 ## Tech Stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,cpp,c,r,dart,flutter,firebase,pytorch,tensorflow,opencv,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons"></p>
