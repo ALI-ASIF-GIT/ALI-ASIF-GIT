@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.svg?v=2e0cb8a" alt="Asif Ali — the signal in the noise: healthcare systems, analytics and computer vision" width="100%">
+  <img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-hero.svg" alt="Asif Ali — the signal in the noise: healthcare systems, analytics and computer vision" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <p align="center"><b>Associate Software Engineer · HIS IT · Healthcare Analytics · Computer Vision</b></p>
 
 <p align="center">
-  <img src="assets/profile-impact.svg?v=2e0cb8a" alt="Selected outcomes: around 40 percent less manual reporting effort, 5,000 OPD visits analysed, 98 percent YOLOv8 validation mAP at 0.5" width="100%">
+  <img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-impact.svg" alt="Selected outcomes: around 40 percent less manual reporting effort, 5,000 OPD visits analysed, 98 percent YOLOv8 validation mAP at 0.5" width="100%">
 </p>
 
 ## The origin story
@@ -25,23 +25,23 @@ I start by understanding the workflow, check the data before trusting it, then e
 <table>
   <tbody>
     <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="assets/projects/nvr-dashboard.svg?v=2e0cb8a" alt="NVR Camera Dashboard manga-style mission illustration" width="100%"></a></td>
+      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/nvr-dashboard.svg" alt="NVR Camera Dashboard manga-style mission illustration" width="100%"></a></td>
       <td width="62%" valign="top"><h3>01 · NVR Camera Dashboard</h3><p>Built in-house for a hospital camera network. Organizes locations, areas, recorders and cameras in one role-aware dashboard, with scoped viewing, audit logs and approval workflows.</p><p><sub>FastAPI · SQLite · JavaScript · go2rtc</sub></p><p><sub>Archive playback and clip export still depend on recorder integration.</sub></p><a href="https://github.com/ALI-ASIF-GIT/nvr-camera-dashboard"><b>Explore project →</b></a></td>
     </tr>
     <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="assets/projects/hospital.svg?v=2e0cb8a" alt="OPD wait-time analytics manga-style mission illustration" width="100%"></a></td>
+      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/hospital.svg" alt="OPD wait-time analytics manga-style mission illustration" width="100%"></a></td>
       <td width="62%" valign="top"><h3>02 · OPD Wait-Time Analysis</h3><p>Analysed 5,000 visits from a public dataset, compared regression models and built a three-page Power BI dashboard.</p><p><sub>SQL · pandas · scikit-learn · Power BI · MAE ≈ 27 min</sub></p><a href="https://github.com/ALI-ASIF-GIT/hospital-opd-wait-time-analysis"><b>Read the case study →</b></a></td>
     </tr>
     <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img src="assets/projects/driver.svg?v=2e0cb8a" alt="Driver attention detection manga-style mission illustration" width="100%"></a></td>
+      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/driver.svg" alt="Driver attention detection manga-style mission illustration" width="100%"></a></td>
       <td width="62%" valign="top"><h3>03 · Driver Drowsiness Detection</h3><p>Fine-tuned YOLOv8 to detect drowsiness and yawning across images, video and webcam input.</p><p><sub>98.0% validation mAP@0.5 · YOLOv8 · OpenCV</sub></p><a href="https://github.com/ALI-ASIF-GIT/DRIVER-DROWSINESS-DETECTION"><b>View project →</b></a></td>
     </tr>
     <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="assets/projects/yolo.svg?v=2e0cb8a" alt="YOLOv5 and YOLOv8 manga-style comparison illustration" width="100%"></a></td>
+      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/yolo.svg" alt="YOLOv5 and YOLOv8 manga-style comparison illustration" width="100%"></a></td>
       <td width="62%" valign="top"><h3>04 · YOLOv5 vs YOLOv8</h3><p>A like-for-like comparison on the same custom 12-class dataset and evaluation setup.</p><p><sub>Validation mAP@0.5 · 0.718 vs 0.721</sub></p><a href="https://github.com/ALI-ASIF-GIT/Comparison-on-Custom-Object-Detection-using-YOLOv5-and-YOLOv8"><b>View comparison →</b></a></td>
     </tr>
     <tr>
-      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img src="assets/projects/lpr.svg?v=2e0cb8a" alt="License plate recognition manga-style mission illustration" width="100%"></a></td>
+      <td width="38%" valign="middle"><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/projects/lpr.svg" alt="License plate recognition manga-style mission illustration" width="100%"></a></td>
       <td width="62%" valign="top"><h3>05 · License Plate Recognition</h3><p>A classical computer-vision pipeline using contour-based plate localization and EasyOCR.</p><p><sub>OpenCV · Canny edges · EasyOCR</sub></p><a href="https://github.com/ALI-ASIF-GIT/License-Plate-Recognition"><b>View project →</b></a></td>
     </tr>
   </tbody>
@@ -86,4 +86,4 @@ Google Data Analytics · Google AI Essentials · NVIDIA Getting Started with Dee
   <a href="mailto:asifaliali0989191@gmail.com"><img src="https://img.shields.io/badge/EMAIL-START%20A%20CONVERSATION-C83D39?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/profile-footer.svg?v=2e0cb8a" alt="Connect with Asif Ali about healthcare analytics, computer vision and applied AI" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ALI-ASIF-GIT/ALI-ASIF-GIT/2e0cb8a68c3a5d0727c5328c211a31f6c264e2b2/assets/profile-footer.svg" alt="Connect with Asif Ali about healthcare analytics, computer vision and applied AI" width="100%"></p>
