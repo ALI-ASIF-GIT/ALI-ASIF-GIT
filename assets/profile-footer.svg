@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Let's build something useful</title><desc id="desc">Open to Data Analyst, Computer Vision, and AI/ML roles.</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1200" y2="170"><stop stop-color="#2D2B55"/><stop offset=".55" stop-color="#1D1B24"/><stop offset="1" stop-color="#17171D"/></linearGradient></defs>
-  <rect width="1200" height="170" rx="24" fill="url(#bg)" stroke="#A678B9" stroke-opacity=".38"/>
-  <circle cx="1100" cy="82" r="42" stroke="#A678B9" stroke-opacity=".4"><animate attributeName="r" values="34;48;34" dur="4s" repeatCount="indefinite"/></circle>
-  <circle cx="1100" cy="82" r="19" fill="#F4A62A"><animate attributeName="opacity" values="1;.68;1" dur="2.4s" repeatCount="indefinite"/></circle>
-  <path d="M1078 82H1122M1100 60V104" stroke="#17171D" stroke-width="3" stroke-linecap="round"/>
-  <text x="54" y="55" fill="#F4A62A" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">OPEN TO THE NEXT CHALLENGE</text>
-  <text x="54" y="101" fill="#F0D9B5" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800">Data Analyst · Computer Vision · AI / ML</text>
-  <text x="56" y="133" fill="#D5C8D8" font-family="Arial,Helvetica,sans-serif" font-size="15">Have a useful problem to solve? Let's talk.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title desc">
+<title id="title">Let's build something useful</title>
+<desc id="desc">Connect with Asif Ali for healthcare data analytics, computer vision and applied AI opportunities.</desc>
+<rect width="1200" height="112" rx="18" fill="#211D30"/>
+<path d="M0 0h210" stroke="#F4A62A" stroke-width="4"/>
+<text x="32" y="47" fill="#F4E5C2" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Have a useful problem to solve?</text>
+<text x="34" y="77" fill="#C8C4D6" font-family="monospace" font-size="13" letter-spacing="1">DATA ANALYTICS  ·  COMPUTER VISION  ·  HEALTHCARE IT</text>
+<path d="M1090 56h52m-18-18 18 18-18 18" fill="none" stroke="#F4A62A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
